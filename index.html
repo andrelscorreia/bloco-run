@@ -303,7 +303,7 @@ const nativa=!!(de.requestFullscreen||de.webkitRequestFullscreen)&&(document.ful
 if(nativa||emFrame)fs.style.display='block';
 fs.addEventListener('click',e=>{
   e.preventDefault();fs.blur();
-  if(emFrame){window.open('https://andrelscorreia.github.io/blocos/','_blank');return;}
+  if(emFrame){window.open('https://andrelscorreia.github.io/bloco-run/','_blank');return;}
   try{
     if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document);}
     else{const p=(de.requestFullscreen||de.webkitRequestFullscreen).call(de);if(p&&p.catch)p.catch(()=>{});}
